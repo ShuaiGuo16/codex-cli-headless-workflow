@@ -1,0 +1,20 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Local diagnostic logs (keep JSONL traces, brief JSON, HTML, and assets)
+*.log
+
+# Writing references used during development
+ref_posts/
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,62 @@
+{
+  "topic": "AI data-center infrastructure",
+  "window_start": "2026-06-01",
+  "window_end": "2026-06-30",
+  "summary": "The sample window spans new capacity, grid planning, and policy oversight.",
+  "events": [
+    {
+      "date": "2026-06-18",
+      "date_basis": "announcement",
+      "title": "Utility announces a grid-capacity study",
+      "category": "power_grid",
+      "summary": "A regional utility opened a study into additional capacity for proposed computing facilities.",
+      "why_it_matters": "The study is an early test of whether announced projects have a credible path to grid service.",
+      "organizations": ["Example Regional Utility"],
+      "locations": ["Example Region"],
+      "sources": [
+        {
+          "publisher": "Example Regional Utility",
+          "title": "Utility opens capacity study",
+          "published_date": "2026-06-18",
+          "url": "https://example.com/energy/capacity-study"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-07",
+      "date_basis": "occurrence",
+      "title": "Developer files plans for a computing campus",
+      "category": "capacity",
+      "summary": "A developer submitted an initial planning application for a multi-building campus.",
+      "why_it_matters": "A formal filing is stronger evidence of progress than an unaccompanied capacity announcement.",
+      "organizations": ["Example Infrastructure"],
+      "locations": ["Example City"],
+      "sources": [
+        {
+          "publisher": "Example Planning Authority",
+          "title": "Planning application summary",
+          "published_date": "2026-06-08",
+          "url": "https://planning.example.org/applications/2026-001"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-24",
+      "date_basis": "publication",
+      "title": "Regulator proposes reporting rules for large loads",
+      "category": "policy",
+      "summary": "A consultation proposed additional disclosure for unusually large electricity-connection requests.",
+      "why_it_matters": "The proposal could change project timelines and the evidence available to market observers.",
+      "organizations": ["Example Energy Regulator"],
+      "locations": ["Example Country"],
+      "sources": [
+        {
+          "publisher": "Example Energy Regulator",
+          "title": "Consultation on large-load reporting",
+          "published_date": "2026-06-24",
+          "url": "https://regulator.example.gov/consultations/large-loads"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "topic": "AI data-center infrastructure",
+  "lookback_days": 30,
+  "max_events": 6,
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "medium",
+  "timeout_seconds": 900,
+  "prompt_path": "../prompts/research_digest.md",
+  "schema_path": "../schemas/evidence_brief.schema.json"
+}
